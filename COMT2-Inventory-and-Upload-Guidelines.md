@@ -1,3 +1,22 @@
+## Overview
+* prepare dataset(s)
+* upload to COMT server
+* contact CI for testing and inclusion in **final** catalog
+
+## Preparing your dataset
+
+Each model simulation/configuration should be contained in it's own directory. Please be descriptive so users browsing results at a later time can quickly understand what the directory contains. For example, from [COMT1](http://comt.sura.org/thredds/catalog/comt_1_archive_full/inundation_tropical/UND_ADCIRC/catalog.html):
+```
+Hurricane_Ike_2D_final_run_with_waves/
+Hurricane_Ike_2D_final_run_without_waves/
+Hurricane_Ike_2D_preliminary_run_1_spinup/
+Hurricane_Ike_2D_preliminary_run_2_spinup_without_advection_implicit_1s/
+Hurricane_Ike_2D_preliminary_run_3_spinup_with_levees/
+Hurricane_Ike_2D_preliminary_run_4_spinup_with_levees_and_river_flow/
+Hurricane_Ike_2D_preliminary_run_5_tides_only/
+Hurricane_Ike_2D_preliminary_run_6_without_waves_and_advection_implicit_1s/
+```
+
 ## FTP(SFTP) access
 
 Uploading of new datasets can be done via [SFTP](http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol).
