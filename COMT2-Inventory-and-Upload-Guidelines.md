@@ -4,7 +4,7 @@
 * contact CI for testing and inclusion in **final** catalog
 
 <a name="prepare"/>
-## Preparing your dataset
+## Preparing Dataset(s)
 
 Each model simulation/configuration should be contained in it's own directory.
 
@@ -23,13 +23,15 @@ Hurricane_Ike_2D_preliminary_run_6_without_waves_and_advection_implicit_1s/
 ```
 
 Each model simulation/configuration should contain the following:
-* input directory (*optional if parent directory contains shared input*
+* input directory (*optional if parent directory contains shared input*)
 * output directory
 * NcML file (to aggregate the contents of the output directory)
 * Metadata document
 
 <a name="upload"/>
-## FTP(SFTP) access
+## Upload Dataset(s)
+
+### FTP(SFTP) access
 
 Uploading of new datasets can be done via [SFTP](http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol).
 
