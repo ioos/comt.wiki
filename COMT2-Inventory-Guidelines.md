@@ -16,7 +16,11 @@ sftp> ls
 comt_2  
 sftp> cd comt_2
 sftp> ls
-README                   cb_hypoxia               gom_hypoxia              pr_inundation_tropical   usw_integration
+README
+cb_hypoxia
+gom_hypoxia
+pr_inundation_tropical
+usw_integration
 ```
 
 ## Directory structure
