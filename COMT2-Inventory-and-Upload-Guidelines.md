@@ -23,10 +23,20 @@ Hurricane_Ike_2D_preliminary_run_6_without_waves_and_advection_implicit_1s/
 ```
 
 Each model simulation/configuration should contain the following:
-* input directory (*optional if parent directory contains shared input*)
 * output directory
 * NcML file (to aggregate the contents of the output directory)
 * Metadata document
+
+An *input* directory should be included if there are any inputs that are not shared in parent directories. CI will create and/or link all inputs from parent directories when the model(s) are included in catalog.
+
+From the above example:
+```
+Hurricane_Ike_2D_final_run_with_waves
+    00_dir.ncml                                1.8 Kbytes 2014-01-30T13:06:25Z
+    Input/
+    Model_Metadata_Ike.ULLR2D.wva.e4.docx    20.44 Kbytes 2013-02-11T15:04:36Z
+    Output/
+```
 
 <a name="upload"/>
 ## Upload Dataset(s)
@@ -49,11 +59,7 @@ sftp> ls
 comt_2  
 sftp> cd comt_2
 sftp> ls
-README
-cb_hypoxia
-gom_hypoxia
-pr_inundation_tropical
-usw_integration
+README  cb_hypoxia  gom_hypoxia  pr_inundation_tropical  usw_integration
 ```
 
 ## Directory structure
@@ -69,7 +75,7 @@ Within `comt_2`, there are 4 project directories
 | USVI/PR Inundation, Surge, Wave Modeling | pr_inundation_tropical |
 | West Coast Modeling Integration          | usw_integration        |
 
-Please read the following carefully. Each organization will be responsible for creating a directory for their organization and model within the relevant project directory with the following convention:
+Each organization will be responsible for creating a directory for their organization and model within the relevant project directory with the following convention:
 
 ORGANIZATION_MODEL
 
@@ -83,6 +89,10 @@ ORGANIZATION_MODEL
 | UNC          | ADCIRC      |
 | UND          | ADCIRCSWAN  |
 
-So the COMTCI organization, which has run TESTMODEL for the 'Chesapeake Bay Hypoxia Modeling' project would have created a directory
+The COMTCI organization, which has run TESTMODEL for the 'Chesapeake Bay Hypoxia Modeling' project would have created a directory
 
 `/comt_2/cb_hypoxia/COMTCI_TESTMODEL`
+
+## Contact CI
+
+When your dataset(s) have been uploaded with the expected directory structure and NcML file, please contact CI for testing. Once CI has validated the NcML, the dataset(s) can be included in the COMT2 catalog.
