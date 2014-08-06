@@ -97,4 +97,5 @@ The COMTCI organization, which has run TESTMODEL for the 'Chesapeake Bay Hypoxia
 
 When your dataset(s) have been uploaded with the expected directory structure and NcML file, please contact CI for testing. Once CI has validated the NcML, the dataset(s) can be included in the COMT2 catalog.
 
-## Once you understand how to create validated NcML, you can add datasets without CI help.  Go to this [Testbed Inventory on Google Drive](https://docs.google.com/spreadsheet/ccc?key=0AmAEVaW9GoHedFZHU3Z4c1pyMkozWmJxSUlGSDk3eVE&usp=drive_web#gid=0) and add a line that points to your dataset.  The key fields are title, a short description of the run, and the location of the `NCML` file.  The thredds COMT catalog is generated every hour using the datasets found in this inventory document. 
+## Loading datasets without CI help
+Once you understand how to create validated NcML, you can add datasets without CI help.  Go to this [Testbed Inventory on Google Drive](https://docs.google.com/spreadsheet/ccc?key=0AmAEVaW9GoHedFZHU3Z4c1pyMkozWmJxSUlGSDk3eVE&usp=drive_web#gid=0) and add a line that points to your dataset.  The key fields are title, a short description of the run, and the location of the `NCML` file.  The thredds COMT catalog is generated every hour using the datasets found in this inventory document. 
