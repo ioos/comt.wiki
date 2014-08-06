@@ -9,6 +9,10 @@ http://comt.sura.org/thredds
 An OPeNDAP Data URL can be opened the same way as a local netcdf file in Matlab 2012a+.  Disadvantage is that the native Matlab tools can't take advantage of CF Conventions. 
 
 ##Using NCTOOLBOX 
-* install the stable version of NCTOOLBOX from http://nctoolbox.github.io/nctoolbox/
-* try running the demos and demos/contrib
-* try running Matlab code contributed by COMT members at https://github.com/ioos/comt/tree/master/matlab
+* Install the stable version of NCTOOLBOX from http://nctoolbox.github.io/nctoolbox/
+* Run the demos in `./demos` and and `./demos/contrib` folders
+* Run examples contributed by COMT members at https://github.com/ioos/comt/tree/master/matlab
+
+## Getting help
+* Create a new issue at https://github.com/ioos/comt/issues
+* Example issue: https://github.com/ioos/comt/issues/26
