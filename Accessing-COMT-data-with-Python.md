@@ -4,7 +4,8 @@ http://comt.sura.org/thredds
 * Browse the catalog and drill down to the OPeNDAP Data URL and then copy that URL to the clipboard.   
 * Use the OPeNDAP Data URL like you would a local netcdf file name.   
 * To examine the contents of the OPeNDAP Data URL in your browser, add an '.html' on to the end.   You will get a `404 not found` error if you don't.
-* You can also search the [NGDC Geoportal](http://www.ngdc.noaa.gov/geoportal) using terms such as `(FVCOM OR ADCIRC) AND Inundation NOT 3D`
+* You can also search the [NGDC Geoportal](http://www.ngdc.noaa.gov/geoportal) using terms such as:
+ `(FVCOM OR ADCIRC) AND Inundation NOT 3D`
 
 ## Use the IPython Notebook Server on the COMT server
 * https://comt.sura.org:5631 
