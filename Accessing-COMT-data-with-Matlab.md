@@ -5,6 +5,8 @@ http://comt.sura.org/thredds
 * Use the OPeNDAP Data URL like you would a local netcdf file name.   
 * To examine the contents of the OPeNDAP Data URL in your browser, add an '.html' on to the end.   You will get a `404 not found` error if you don't.
 
+* You can also search the [NGDC Geoportal](http://www.ngdc.noaa.gov/geoportal) using terms such as `(FVCOM OR ADCIRC) AND Inundation NOT 3D`
+
 ## Using the Native Matlab tools 
 An OPeNDAP Data URL can be opened the same way as a local netcdf file in Matlab 2012a+.  Disadvantage is that the native Matlab tools can't take advantage of CF Conventions. 
 
