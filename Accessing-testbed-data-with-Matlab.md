@@ -14,4 +14,5 @@ An OPeNDAP Data URL can be opened the same way as a local netcdf file in Matlab 
 * Run examples contributed by COMT members at https://github.com/ioos/comt/tree/master/matlab
 
 ## Getting help
-* Raise an issue.  Example: https://github.com/ioos/comt/issues/26
+* Create a new issue at https://github.com/ioos/comt/issues.  
+* Example: https://github.com/ioos/comt/issues/26
