@@ -5,10 +5,14 @@ http://comt.sura.org/thredds
 * Use the OPeNDAP Data URL like you would a local netcdf file name.   
 * To examine the contents of the OPeNDAP Data URL in your browser, add an '.html' on to the end.   You will get a `404 not found` error if you don't.
 
+## Use the IPython Notebook Server on the COMT server
+* https://comt.sura.org:5631 
+* get password from CI
+* performs computations close to the data
+
 ## Use the free Anaconda Python Distribution for local work
 * You don't have to, but it makes life a lot easier, as 100s of packages are available (NetCDF4-Python is already installed, `conda install basemap` installs basemap...) 
-
-## Use NetCDF4 to open OPeNDAP URLs
+* Install Iris on linux and mac (Iris doesn't work on windows yet)
 
 ## COMT Python Examples 
 * Python contributions by COMT members at https://github.com/ioos/comt/tree/master/python
