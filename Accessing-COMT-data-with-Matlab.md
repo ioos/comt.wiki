@@ -12,7 +12,8 @@ An OPeNDAP Data URL can be opened the same way as a local netcdf file in Matlab 
 * Install the stable version of NCTOOLBOX from http://nctoolbox.github.io/nctoolbox/
 * Run the demos in `./demos` and and `./demos/contrib` folders
 
-## Examples: Matlab contributions by COMT members at https://github.com/ioos/comt/tree/master/matlab
+## COMT Matlab Examples 
+* Matlab contributions by COMT members at https://github.com/ioos/comt/tree/master/matlab
 
 ## Getting help
 * Create a issue.  Example: https://github.com/ioos/comt/issues/26
