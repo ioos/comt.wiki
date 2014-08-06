@@ -52,7 +52,7 @@ port: 22
 
 #### example command line access
 ```
-$ sftp username@comt.sura.org
+$ sftp sura_ftp@comt.sura.org
 Connecting to comt.sura.org...
 sura_ftp@comt.sura.org's password:
 sftp> ls
