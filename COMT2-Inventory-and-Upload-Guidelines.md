@@ -45,8 +45,7 @@ Hurricane_Ike_2D_final_run_with_waves
 
 Uploading of new datasets can be done via [SFTP](http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol).
 
-To connect, please contact the CI team or your projects PI for username and password, then connect to the following server.
-
+To connect, please use `sura_ftp` for username.  Contact [Rich Signell](rsignell@usgs.gov) for the password.
 host: comt.sura.org  
 port: 22
 
