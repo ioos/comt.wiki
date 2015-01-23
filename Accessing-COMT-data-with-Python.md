@@ -7,12 +7,12 @@ http://comt.sura.org/thredds
 * You can also search the [NGDC Geoportal](http://www.ngdc.noaa.gov/geoportal) using terms such as:
  `(FVCOM OR ADCIRC) AND Inundation NOT 3D`
 
-## Use the IPython Notebook Server on the COMT server
-* https://comt.sura.org:5631 
-* get password from CI
+## Use Wakari Enterprise Python on the COMT server
+* https://comt.sura.org:3690 
+* ask rsignell@usgs.gov for an account
 * performs computations close to the data
 
-## Use the free Anaconda Python Distribution for local work
+## Use the free Anaconda Python Distribution on your local machine
 * You don't have to, but it makes life a lot easier, as 100s of packages are available (NetCDF4-Python is already installed, `conda install basemap` installs basemap...) 
 * Install Iris on linux and mac (Iris doesn't work on windows yet)
 
