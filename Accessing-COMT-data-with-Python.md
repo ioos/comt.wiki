@@ -15,7 +15,7 @@ http://comt.sura.org/thredds
 
 ## Option 2. Use Python locally on your computer
 * Download the free [Anaconda Python Distribution](https://store.continuum.io/cshop/anaconda/)
-* Install the IOOS python packages: [Linux],[Mac],[Windows]
+* Install the IOOS python packages: [Linux](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment-for-Linux),[Mac](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Anaconda-Python-environment-for-MacOS64),[Windows](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-Environment-for-Win64)
 
 ## COMT Python Examples 
 * Python contributions by COMT members at https://github.com/ioos/comt/tree/master/python
