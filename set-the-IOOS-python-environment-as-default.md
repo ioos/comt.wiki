@@ -10,9 +10,20 @@ source activate IOOS
 which should (after a while) report back:
 `prepending /projects/<username>/<project>/envs/IOOS/bin to your path`.
 
-Then, back on your project page, select the `Compute Resource Config` icon, and where there is a type-in box that says `Environment Prefix` under the heading `Conda Environment`, type in the full path that was reported back, but without the `/bin` at the end.  
+For example, my username is `rsignell`, my project was called `IOOS`, so at the end of typing the lines above, I got back:
+```
+[rsignell@testbed2 IOOS]$ source activate IOOS                                                                                   
+discarding /opt/wakari/anaconda/bin from PATH                                                                                    
+prepending /projects/rsignell/IOOS/envs/IOOS/bin to PATH    
+```      
 
-For example, my username is `rsignell`, my project was called `IOOS`, and the environment I created I also called `IOOS`, so I specified: 
+Then, back on your project page, select the `Compute Resource Config` icon, and where there is a type-in box that says `Environment Prefix` under the heading `Conda Environment`, type in the full path that was reported back above, but without the `/bin` at the end.   
+
+Since I got back
+```
+prepending /projects/rsignell/IOOS/envs/IOOS/bin to PATH   
+```                                                              
+I specified this in the `Environment Prefix` box: 
 `/projects/rsignell/IOOS/envs/IOOS`  
 
 
