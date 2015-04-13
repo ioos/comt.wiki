@@ -8,11 +8,11 @@ http://comt.sura.org/thredds
  `(FVCOM OR ADCIRC) AND Inundation NOT 3D`
 
 ## Option 1. Use Python remotely from your browser:  
+* Benefits: performs computations close to the data and you don't need to install anything on your computer
 * Use Wakari Enterprise Python on the COMT server
 * Location: https://comt.sura.org:3690 
 * Ask rsignell@usgs.gov for an account
-* Benefits: performs computations close to the data and you don't need to install anything on your computer
-
+* Create a project and [[set the IOOS python environment as default]]
 ## Option 2. Use Python locally on your computer
 * Set up the Python IOOS environment on [Linux](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment-for-Linux)
 * Set up the Python IOOS environment on [Mac](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Anaconda-Python-environment-for-MacOS64)
