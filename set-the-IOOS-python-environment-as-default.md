@@ -24,6 +24,8 @@ Since I got back
 prepending /projects/rsignell/IOOS/envs/IOOS/bin to PATH   
 ```                                                              
 I specified this in the `Environment Prefix` box: 
-`/projects/rsignell/IOOS/envs/IOOS`  
+```
+/projects/rsignell/IOOS/envs/IOOS
+```  
 
 
