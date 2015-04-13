@@ -8,7 +8,7 @@ conda create -n IOOS --file=ioos_req.txt
 source activate IOOS
 ```
 which should (after a while) report back:
- `prepending /projects/<username>/<project>/envs/IOOS/bin to your path`.
+`prepending /projects/<username>/<project>/envs/IOOS/bin to your path`.
 
 Then, back on your project page, select the `Compute Resource Config` icon, and where there is a type-in box that says `Environment Prefix` under the heading `Conda Environment`, type in the full path that was reported back, but without the `/bin` at the end.  
 
