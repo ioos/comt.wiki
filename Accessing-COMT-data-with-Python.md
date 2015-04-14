@@ -12,7 +12,7 @@ http://comt.sura.org/thredds
 * Use Wakari Enterprise Python on the COMT server
 * Location: https://comt.sura.org:3690 
 * Ask rsignell@usgs.gov for an account
-* Create a project and [[Using-the-IOOS-python-environment-in-Wakari-Enterprise]]
+* Create a project and [[Using the IOOS python environment in Wakari Enterprise]]
 
 ## Option 2. Use Python locally on your computer
 * Set up the Python IOOS environment on [Linux](https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment-for-Linux)
