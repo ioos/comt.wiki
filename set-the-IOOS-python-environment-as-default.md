@@ -4,7 +4,7 @@ In the terminal, type:
 ```
 conda config --add channels ioos-rhel6 -f
 wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt 
-conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7
+conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7 -y
 source activate IOOS
 ```
 which should (after a while) report back:
