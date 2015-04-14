@@ -13,6 +13,6 @@ IOOS                  *  /projects/rsignell/test/envs/IOOS
 ```
 showing you where the environment is located.
 
-Then, back on your project page, select the `Compute Resource Config` icon. On the right side of the page, under the heading `Conda Environment`, there is a type-in box that says `Environment Prefix`.  Copy the above full path to the environment (e.g. `/projects/rsignell/test/envs/IOOS`) into that box.  This sets the default environment for this project.
+Then, back on your project page, select the "Compute Resource Config" icon. On the right side of the page, under the heading "Conda Environment", there is a type-in box that says "Environment Prefix".  Copy the above full path to the environment (e.g. `/projects/rsignell/test/envs/IOOS`) into that box.  This sets the default environment for this project.
 
 
