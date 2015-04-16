@@ -4,7 +4,7 @@ In the terminal, type:
 ```bash
 conda config --add channels ioos-rhel6 -f
 wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt 
-conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7 -y
+conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7 --yes
 conda info -e | grep IOOS
 ```
 which will create the IOOS environment, and if successfuly, should report back something like:
