@@ -2,7 +2,7 @@ Select your project, then select the `terminal` icon.
 
 In the terminal, type:
 ```bash
-conda config --add channels ioos-rhel6 -f
+conda config --add channels ioos-rhel6 --add channels wakari -f
 wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt 
 conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7 --yes
 conda info -e | grep IOOS
