@@ -1,4 +1,4 @@
-Select your project, then select the `terminal` icon.  
+Create or select your project (here my project is called `test`), then select the `terminal` icon.  
 
 In the terminal, type:
 ```bash
