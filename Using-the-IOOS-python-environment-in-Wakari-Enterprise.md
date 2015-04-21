@@ -2,10 +2,11 @@ Create or select your project (here my project is called `test`), then select th
 
 In the terminal, type:
 ```bash
+ENV=IOOS
 conda config --add channels ioos-rhel6 --add channels wakari -f
 wget https://raw.githubusercontent.com/ioos/conda-recipes/master/00_env_requirements/ioos/ioos_req.txt 
-conda create -n IOOS --file=ioos_req.txt  ipython-we python=2.7 --yes
-conda info -e | grep IOOS
+conda create -n $ENV --file=ioos_req.txt  ipython-we python=2.7 --yes
+conda info -e | grep $ENV
 ```
 which will create the IOOS environment, and if successfuly, should report back something like:
 ```bash
