@@ -41,9 +41,8 @@ Hurricane_Ike_2D_final_run_with_waves
 <a name="upload"/>
 ## Upload Dataset(s)
 
-### GridFTP access
-For large datasets (e.g. > 100GB), please use GridFTP, which is designed for this purpose.  It can automatically handle network timeouts, and checks to make sure the transferred dataset is identical to the source.  It has a one time setup of [Globus Connect Personal](https://www.globus.org/globus-connect-personal) that takes about 5 minutes:
-https://www.youtube.com/watch?v=EIblYHNHjPM
+
+
 ### FTP(SFTP) access
 
 Uploading of new datasets can be done via [SFTP](http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol).
@@ -64,6 +63,9 @@ sftp> cd comt_2
 sftp> ls
 README  cb_hypoxia  gom_hypoxia  pr_inundation_tropical  usw_integration
 ```
+### GridFTP access
+For large datasets (e.g. > 100GB), please use GridFTP, which is designed for this purpose.  It can automatically handle network timeouts, and checks to make sure the transferred dataset is identical to the source.  It has a one time setup of [Globus Connect Personal](https://www.globus.org/globus-connect-personal) that takes about 5 minutes, which is a lot shorter than dealing with problems when your sftp transfer hangs in the middle and you have to start over.   Here's a short video that walks you through the process: https://www.youtube.com/watch?v=EIblYHNHjPM.   When you are ready to transfer files, connect to the "ioos#comt" endpoint, using the username `sura_ftp` and the password as described above. 
+
 
 ## Directory structure
 
