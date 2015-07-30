@@ -41,6 +41,9 @@ Hurricane_Ike_2D_final_run_with_waves
 <a name="upload"/>
 ## Upload Dataset(s)
 
+### GridFTP access
+For large datasets (e.g. > 100GB), please use GridFTP, which is designed for this purpose.  It can automatically handle network timeouts, and checks to make sure the transferred dataset is identical to the source.  It has a one time setup of [Globus Connect Personal](https://www.globus.org/globus-connect-personal) that takes about 5 minutes:
+https://www.youtube.com/watch?v=EIblYHNHjPM
 ### FTP(SFTP) access
 
 Uploading of new datasets can be done via [SFTP](http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol).
