@@ -2,6 +2,7 @@
 [CB Hypoxia](#cb_hypoxia)
 [GOM Hypoxia](#gom_hypoxia)
 
+---
 <a name="cb_hypoxia"/>
 ## CB Hypoxia
 ### variables
@@ -13,6 +14,7 @@
 |-----|---|------|-----|
 |||||
 
+---
 <a name="gom_hypoxia"/>
 ## GOM Hypoxia
 ### variables
@@ -32,7 +34,7 @@
 |LSU FVCOM simpleO2model run_regular_SOC|2005-2006|:x:|latitude & longitude have projected values, no BL<sub>*bot*|
 |LSU FVCOM simpleO2model run_SOC_with_fixed_temperature|2005-2006|:x:|latitude & longitude have projected values, no BL<sub>*bot*|
 
-
+---
 ## Links
 [COMT2 THREDDS Data Server](http://comt.sura.org/thredds/catalog/comt2/catalog.html)
 
