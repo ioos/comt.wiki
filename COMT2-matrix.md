@@ -1,8 +1,8 @@
-##### Table of Contents  
+## Table of Contents  
 [GOM hypoxia](#gom_hypoxia)
 
 <a name="gom_hypoxia"/>
-# GOM hypoxia
+## GOM hypoxia
 ### variables
 |variable|description|CF standard_name|units|
 |--------|-----------|----------------|-----|
@@ -19,3 +19,10 @@
 |EPA_GEM||:x:|sample data only|
 |LSU FVCOM simpleO2model run_regular_SOC|2005-2006|:x:|latitude & longitude have projected values, no BL<sub>*bot*|
 |LSU FVCOM simpleO2model run_SOC_with_fixed_temperature|2005-2006|:x:|latitude & longitude have projected values, no BL<sub>*bot*|
+
+
+## Links
+[COMT2 THREDDS Data Server](http://comt.sura.org/thredds/catalog/comt2/catalog.html)
+
+## Contact
+contact @brianmckenna brian.mckenna@rpsgroup.com
