@@ -1,8 +1,20 @@
-## Table of Contents  
-[GOM hypoxia](#gom_hypoxia)
+## Table of Contents
+[CB Hypoxia](#cb_hypoxia)
+[GOM Hypoxia](#gom_hypoxia)
+
+<a name="cb_hypoxia"/>
+## CB Hypoxia
+### variables
+|variable|description|CF standard_name|units|
+|--------|-----------|----------------|-----|
+|DO|*dissolved oxygen*|||
+### models
+|model|PoR|online|notes|
+|-----|---|------|-----|
+|||||
 
 <a name="gom_hypoxia"/>
-## GOM hypoxia
+## GOM Hypoxia
 ### variables
 |variable|description|CF standard_name|units|
 |--------|-----------|----------------|-----|
