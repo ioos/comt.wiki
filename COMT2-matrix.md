@@ -1,4 +1,3 @@
-__TOC__
 ---
 <a name="cb_hypoxia"/>
 ## CB Hypoxia
