@@ -1,8 +1,3 @@
-## Table of Contents
-[CB Hypoxia](#cb_hypoxia)
-[GOM Hypoxia](#gom_hypoxia)
-[PR Inundation](#pr_inundation)
-[US West Coast Integration](#uswc_integration)
 ---
 <a name="cb_hypoxia"/>
 ## CB Hypoxia
