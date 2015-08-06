@@ -8,7 +8,10 @@
 ### models
 |model|PoR|online|notes|
 |-----|---|------|-----|
-|||||
+|CHESROMS_1termDO_2004-2005_surfsat|2004-2005|:white_check_mark:||
+|ChesROMS_1termDO_1984-2013|1984-2012|:white_check_mark:||
+|NOAACSDL_ROMS|2004-2005|:white_check_mark:||
+|VIMS_CHesROMS-ECB|2001-2006|:white_check_mark:|first time step is repeated in last value|
 
 ---
 <a name="gom_hypoxia"/>
