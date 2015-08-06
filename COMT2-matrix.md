@@ -43,7 +43,10 @@
 ### models
 |model|PoR|online|notes|
 |-----|---|------|-----|
-|||||
+|EMC_ADCIRC-WW3|2013-10-06T00:00:00Z/2013-10-06T21:00:00Z|:white_check_mark:||
+|NRL_Delft3D|2008-09-09T00:00:00Z/2008-09-14T06:00:00Z|:white_check_mark:||
+|NWS-SJU_WRF-ARW||:x:|GRIB files only|
+|UND_ADCIRCSWAN|2005-09-22T01:00:00Z/2005-09-24T00:00:00Z|:white_check_mark:||
 
 ---
 <a name="uswc_integration"/>
